@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-02",
+ "generatedAt": "2026-11-07",
  "devices": [
   {
    "id": "heltec-v3",
@@ -9,9 +9,9 @@
    "firmware": "APE DualBoot",
    "chipFamily": "ESP32-S3",
    "flashSize": "8MB",
-   "version": "2.8.2.b9d3dd1",
+   "version": "2.8.3.d2a795e",
    "channel": "candidate",
-   "releaseDate": "2026-11-02",
+   "releaseDate": "2026-11-07",
    "image": "assets/boards/heltec-v3.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -26,9 +26,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/heltec-v3/factory/APE-Heltec-V3-DualBoot-8MB-20261102-b922ec9257c9ed84.factory.bin",
+      "file": "firmware/heltec-v3/factory/APE-Heltec-V3-DualBoot-8MB-20261107-6b17dd024a96d946.factory.bin",
       "offset": "0x0",
-      "sha256": "b922ec9257c9ed846209f753284011bc4ccd342087557a54fa4175b5e975ac4e"
+      "sha256": "6b17dd024a96d946442515a1afe7c374344159081cf1e2eb0eda33780bdf3512"
      }
     ]
    },
@@ -43,9 +43,9 @@
      },
      {
       "name": "meshtastic",
-      "file": "firmware/heltec-v3/update/meshtastic-418d94efa52a3dd9.bin",
+      "file": "firmware/heltec-v3/update/meshtastic-87b29c00182177b7.bin",
       "offset": "0x300000",
-      "sha256": "418d94efa52a3dd9bba303bafa2b96b718daa3763cf437aa4122a9448d6faed0"
+      "sha256": "87b29c00182177b7c3537d90d92f82683aa042c7eb6ec8269801e41c3c06f371"
      }
     ],
     "loaderChanged": false,
@@ -62,9 +62,9 @@
    "loaderVersion": "1.0.0",
    "provenance": {
     "meshtastic": {
-     "version": "2.8.2.b9d3dd1",
+     "version": "2.8.3.d2a795e",
      "source": "https://github.com/meshtastic/firmware",
-     "commit": "b9d3dd1bb7d2c75f450c42517060ec5c59ea075e"
+     "commit": "d2a795eb7"
     },
     "meshcore": {
      "version": "v1.18.0",
@@ -87,9 +87,9 @@
    "chipFamily": "ESP32-S3",
    "flashSize": "16MB",
    "psramSize": "2MB QUAD/QSPI",
-   "version": "2.8.2.f55f988",
+   "version": "2.8.3.0ed1277",
    "channel": "candidate",
-   "releaseDate": "2026-11-02",
+   "releaseDate": "2026-11-07",
    "image": "assets/boards/heltec-v4.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -104,9 +104,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261102-9bb20974408a6c5c.factory.bin",
+      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261107-a2d8858fbd1d7191.factory.bin",
       "offset": "0x0",
-      "sha256": "9bb20974408a6c5ce54c86fc97dbfadd0472848951f8f076813e611b7e685c3e"
+      "sha256": "a2d8858fbd1d719134ce6021adb0f5a2e9dc17dec889565d2867c2e71b401046"
      }
     ]
    },
@@ -129,8 +129,8 @@
      },
      {
       "name": "meshtastic",
-      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-f72ce5b298607085.bin",
-      "sha256": "f72ce5b298607085f908c95e675f1617e0d5d32cadd8ebb62481354b9d980906",
+      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-8ff2918ab3b13471.bin",
+      "sha256": "8ff2918ab3b1347104ba77e16fa8d0bffdda676a0d2cb2e7a62c024bf3c554a7",
       "offset": "0x3a0000"
      }
     ],
@@ -145,8 +145,8 @@
      "source": "https://github.com/meshcore-dev/MeshCore"
     },
     "meshtastic": {
-     "version": "2.8.2.f55f988",
-     "commit": "4c89b6937cc5073fc71fa825dfcca7c9f18becee",
+     "version": "2.8.3.0ed1277",
+     "commit": "11e3b2801aae2bd44855ff08036639301297e3bc",
      "source": "https://github.com/meshtastic/firmware"
     },
     "loader": {
@@ -193,9 +193,9 @@
    "flashSize": "16MB",
    "psramSize": "8MB",
    "display": "1.47-inch 172\u00d7320 capacitive touch LCD",
-   "version": "2.8.2.d001d1d",
+   "version": "2.8.3.2ed6f77",
    "channel": "candidate",
-   "releaseDate": "2026-11-02",
+   "releaseDate": "2026-11-07",
    "image": "assets/boards/t147.webp",
    "requiresExternalRadio": true,
    "wiring": {
@@ -255,8 +255,8 @@
     "eraseAll": true,
     "parts": [
      {
-      "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261102-c4143dfc1fd65aab.factory.bin",
-      "sha256": "c4143dfc1fd65aabea93a8a941a7df997fcbdb76053347b670143595b9a17990",
+      "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261107-0e9707638e1b2c7f.factory.bin",
+      "sha256": "0e9707638e1b2c7fcd674f1079ecd3af044ee6f30d7241615f70784d81038132",
       "name": "factory",
       "offset": "0x0"
      }
@@ -281,8 +281,8 @@
      },
      {
       "name": "meshtastic",
-      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-d4ab97c6d34cd089.bin",
-      "sha256": "d4ab97c6d34cd0897455f1dd230450faf5130a4e2197000e7f808910b4857bc7",
+      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-9642857dfc2d9f17.bin",
+      "sha256": "9642857dfc2d9f17be5dda9fe34eb0148fc09e59fe01026467152351d2d9486f",
       "offset": "0x520000"
      }
     ],
@@ -295,8 +295,8 @@
      "source": "https://github.com/ALLFATHER-BV/wadamesh"
     },
     "meshtastic": {
-     "version": "2.8.2.d001d1d",
-     "commit": "4c89b6937cc5073fc71fa825dfcca7c9f18becee",
+     "version": "2.8.3.2ed6f77",
+     "commit": "11e3b2801aae2bd44855ff08036639301297e3bc",
      "source": "https://github.com/meshtastic/firmware"
     },
     "loader": {
@@ -345,9 +345,9 @@
    "flashSize": "16MB",
    "psramSize": "8MB",
    "display": "1.47-inch 172\u00d7320 capacitive touch LCD",
-   "version": "2.8.2.198a057",
+   "version": "2.8.3.8ba7419",
    "channel": "candidate",
-   "releaseDate": "2026-11-02",
+   "releaseDate": "2026-11-07",
    "image": "assets/boards/t147.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -356,9 +356,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/t147-nolora/factory/T147-NoLoRa-20261102-2f6da85c6fdbf71b.factory.bin",
+      "file": "firmware/t147-nolora/factory/T147-NoLoRa-20261107-edc1a0627c16182e.factory.bin",
       "offset": "0x0",
-      "sha256": "2f6da85c6fdbf71be598f3c9455bbb95bf086d51a98e55d87189aeb5f13f11f6"
+      "sha256": "edc1a0627c16182ebaa43930a4aed165c707044f3902e0809c5483543db3a7a0"
      },
      {
       "name": "littlefs",
@@ -373,18 +373,18 @@
     "parts": [
      {
       "name": "meshtastic",
-      "file": "firmware/t147-nolora/update/meshtastic-e3756247e4a2ba04.bin",
+      "file": "firmware/t147-nolora/update/meshtastic-e2ec3fde69f20088.bin",
       "offset": "0x10000",
-      "sha256": "e3756247e4a2ba044ad492ea788275684ed4eb4b0531d14192d79447654c869a"
+      "sha256": "e2ec3fde69f200884ec425f87ca5a8a25d4815d35514d2dc8b9e3c6ff58e8ea1"
      }
     ],
     "loaderChanged": false
    },
    "provenance": {
     "meshtastic": {
-     "version": "2.8.2.198a057",
+     "version": "2.8.3.8ba7419",
      "source": "https://github.com/meshtastic/firmware",
-     "commit": "198a057921935baa019e2e9cf2e43899ff755093"
+     "commit": "8ba741971"
     }
    }
   }

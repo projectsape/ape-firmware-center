@@ -16,9 +16,9 @@
     "acceptedOn": "2026-10-10"
   },
   "factory": {
-    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261102-9bb20974408a6c5c.factory.bin",
+    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261107-a2d8858fbd1d7191.factory.bin",
     "bytes": 16777216,
-    "sha256": "9bb20974408a6c5ce54c86fc97dbfadd0472848951f8f076813e611b7e685c3e"
+    "sha256": "a2d8858fbd1d719134ce6021adb0f5a2e9dc17dec889565d2867c2e71b401046"
   },
   "partitionTable": {
     "file": "firmware/heltec-v4/update/partitions-ota-v1.bin",
@@ -45,16 +45,16 @@
       "slotSize": "0x200000"
     },
     "meshtastic": {
-      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-f72ce5b298607085.bin",
-      "bytes": 2296720,
-      "sha256": "f72ce5b298607085f908c95e675f1617e0d5d32cadd8ebb62481354b9d980906",
+      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-8ff2918ab3b13471.bin",
+      "bytes": 2298400,
+      "sha256": "8ff2918ab3b1347104ba77e16fa8d0bffdda676a0d2cb2e7a62c024bf3c554a7",
       "manifest": "firmware/heltec-v4/update/meshtastic/manifest.json",
-      "version": "2.8.2.f55f988",
-      "commit": "4c89b6937cc5073fc71fa825dfcca7c9f18becee",
-      "espAppVersion": "v2.7.23.b246bcd-1216-g9a412fceb",
+      "version": "2.8.3.0ed1277",
+      "commit": "11e3b2801aae2bd44855ff08036639301297e3bc",
+      "espAppVersion": "v2.7.23.b246bcd-1251-g0ed12773e",
       "offset": "0x3a0000",
       "slotSize": "0x300000"
     }
   },
-  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102"
+  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication"
 }
