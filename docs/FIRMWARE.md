@@ -11,16 +11,16 @@ is still awaiting that pass.
 
 ## Waveshare T147 LoRa DualBoot — WadaMesh + Meshtastic + OTA
 
-Release: **2026-11-07** · catalog channel: **candidate**.
-WadaMesh `v1.18.0.1-touch` (`beta_101`); Meshtastic `2.8.3.2ed6f77`; Loader `Legacy-20261007`.
+Release: **2026-11-08** · catalog channel: **candidate**.
+WadaMesh `v1.18.0.1-touch` (`beta_101`); Meshtastic `2.8.3.29b385d`; Loader `Legacy-20261007`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
 | `wadamesh-d3afeef2c8bc7120.bin` | `0x1a0000` | 3489456 | `d3afeef2c8bc7120e2b508a8e959d792478e90e956237d90665f7aff0c56379c` |
-| `meshtastic-9642857dfc2d9f17.bin` | `0x520000` | 3759488 | `9642857dfc2d9f17be5dda9fe34eb0148fc09e59fe01026467152351d2d9486f` |
+| `meshtastic-c1073b1bbc6c3841.bin` | `0x520000` | 3823360 | `c1073b1bbc6c3841c201c17af27bb87128f56f122bee83625a533328d5aa5090` |
 | `partitions-ota-v2.bin` | `0x8000` | 4096 | `c7e60fcb1a19ecb84df674a908c8e48744e3f5fb8a81fa19fb4f341b07db4cfa` |
 | `loader-3b44fb49fe56adf2.bin` | `0x20000` | 1289104 | `3b44fb49fe56adf2e237ce232eb261dd1a5988d970ff8c9a7e26bd6a04051e61` |
-| `APE-T147-LoRa-DualBoot-OTA-20261107-0e9707638e1b2c7f.factory.bin` | `0x0` | 16777216 | `0e9707638e1b2c7fcd674f1079ecd3af044ee6f30d7241615f70784d81038132` |
+| `APE-T147-LoRa-DualBoot-OTA-20261108-f039869a61cf0f6d.factory.bin` | `0x0` | 16777216 | `f039869a61cf0f6d61a08ee119e483517bcef48f886aff857a09c93edd9e6997` |
 
 - USB Update writes WadaMesh and Meshtastic. The loader is unchanged.
 - Layout `ape-t147-dualboot-ota-v2`; the installed partition sector is checked before each USB update.
@@ -33,13 +33,13 @@ External GPS defaults: enabled in both apps, ESP32 RX44/TX43 at 9600 baud. Inclu
 
 ## Waveshare T147 NoLoRa — Meshtastic
 
-Release: **2026-11-07** · catalog channel: **candidate**.
-Meshtastic `2.8.3.8ba7419`.
+Release: **2026-11-08** · catalog channel: **candidate**.
+Meshtastic `2.8.3.2523fd9`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshtastic-e2ec3fde69f20088.bin` | `0x10000` | 3728128 | `e2ec3fde69f200884ec425f87ca5a8a25d4815d35514d2dc8b9e3c6ff58e8ea1` |
-| `T147-NoLoRa-20261107-edc1a0627c16182e.factory.bin` | `0x0` | 3793664 | `edc1a0627c16182ebaa43930a4aed165c707044f3902e0809c5483543db3a7a0` |
+| `meshtastic-5411852d83cbaf47.bin` | `0x10000` | 3785520 | `5411852d83cbaf47cd7d606e40742c88dd03e173ccee7933d3a43128faae901a` |
+| `T147-NoLoRa-20261108-610233e12761900d.factory.bin` | `0x0` | 3851056 | `610233e12761900dc2cd25f1f53bc98fee51db5700a0cb4b72be30907bed88da` |
 | `T147-NoLoRa.littlefs.bin` | `0xC90000` | 3538944 | `2025b200ef42e636a5258f8db9f734a855dfb91a8a36c3c2bbdc5ea2f0ce92c6` |
 
 - USB Update writes the application at `0x10000`, preserving NVS and the filesystem.

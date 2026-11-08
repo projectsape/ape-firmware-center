@@ -16,9 +16,9 @@
     "acceptedOn": "2026-10-07"
   },
   "factory": {
-    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261107-0e9707638e1b2c7f.factory.bin",
+    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261108-f039869a61cf0f6d.factory.bin",
     "bytes": 16777216,
-    "sha256": "0e9707638e1b2c7fcd674f1079ecd3af044ee6f30d7241615f70784d81038132"
+    "sha256": "f039869a61cf0f6d61a08ee119e483517bcef48f886aff857a09c93edd9e6997"
   },
   "partitionTable": {
     "file": "firmware/t147-dualboot/update/partitions-ota-v2.bin",
@@ -45,18 +45,18 @@
       "slotSize": "0x380000"
     },
     "meshtastic": {
-      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-9642857dfc2d9f17.bin",
-      "bytes": 3759488,
-      "sha256": "9642857dfc2d9f17be5dda9fe34eb0148fc09e59fe01026467152351d2d9486f",
+      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-c1073b1bbc6c3841.bin",
+      "bytes": 3823360,
+      "sha256": "c1073b1bbc6c3841c201c17af27bb87128f56f122bee83625a533328d5aa5090",
       "manifest": "firmware/t147-dualboot/update/meshtastic/manifest.json",
-      "version": "2.8.3.2ed6f77",
+      "version": "2.8.3.29b385d",
       "commit": "11e3b2801aae2bd44855ff08036639301297e3bc",
-      "espAppVersion": "v2.8.0.47db0e3-344-g2ed6f7745",
+      "espAppVersion": "v2.8.0.47db0e3-344-g2ed6f7745-d",
       "offset": "0x520000",
       "slotSize": "0x400000"
     }
   },
-  "approval": "owner-authorized-wadamesh-v1.17.4-touch-publication-20261004;owner-authorized-loader-usb-identity-20261004;owner-authorized-stamped-adoption-test-20261004;owner-accepted-and-authorized-loader-auto-check-publication-20261007;owner-authorized-wadamesh-beta90-publication-20261009;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;owner-authorized-20261029-gps-beta101-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication",
+  "approval": "owner-authorized-wadamesh-v1.17.4-touch-publication-20261004;owner-authorized-loader-usb-identity-20261004;owner-authorized-stamped-adoption-test-20261004;owner-accepted-and-authorized-loader-auto-check-publication-20261007;owner-authorized-wadamesh-beta90-publication-20261009;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;owner-authorized-20261029-gps-beta101-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication",
   "partitions": {
     "nvs": {
       "type": 1,
