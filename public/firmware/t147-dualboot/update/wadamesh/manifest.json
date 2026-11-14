@@ -2,14 +2,14 @@
   "schema_version": 3,
   "version": "v1.18.0.1-touch",
   "app_version": "v1.18.0.1-touch",
-  "commit": "53d17d0b0f22fc5fe460e13d5ef2e0d3008ca03a",
+  "commit": "89fb0c0c47040a5435e683fc398b9a8223d9e8f8",
   "health_protocol": 0,
   "board": "waveshare-esp32-s3-touch-lcd-1.47-lora-dualboot",
   "component": "wadamesh",
   "layout": "ape-t147-dualboot-ota-v2",
-  "size": 3489456,
-  "sha256": "d3afeef2c8bc7120e2b508a8e959d792478e90e956237d90665f7aff0c56379c",
-  "firmware_url": "wadamesh-d3afeef2c8bc7120.bin",
+  "size": 3523760,
+  "sha256": "87e960e2948ef81e48d9486cdb5457c93f3be4076c8b2ca443561bddf2e2ee11",
+  "firmware_url": "wadamesh-87e960e2948ef81e.bin",
   "notes": "USB=OTA; same bytes as factory and USB; dualboot layout unchanged.",
-  "signature": "MEYCIQC68erVpWdPD4fEhB+VhcC+NuC1DBLAqdrAJ/HrNBZUtQIhALkXC1uxF/esVFrdy+AMBkWJiu1BQQLvI38C7eQIZzQd"
+  "signature": "MEUCIAcbIQ3H2VUGyI/UDkUUEFVdlkjVga/s0FvquTtuONozAiEAjgTujcBKeB66CexmtCdrIYAEVrYlw75AFg+8UeabGNU="
 }
