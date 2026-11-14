@@ -33,13 +33,13 @@ External GPS defaults: enabled in both apps, ESP32 RX44/TX43 at 9600 baud. Inclu
 
 ## Waveshare T147 NoLoRa — Meshtastic
 
-Release: **2026-11-08** · catalog channel: **candidate**.
-Meshtastic `2.8.3.2523fd9`.
+Release: **2026-11-13** · catalog channel: **candidate**.
+Meshtastic `2.8.3.7f2eb8b`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshtastic-5411852d83cbaf47.bin` | `0x10000` | 3785520 | `5411852d83cbaf47cd7d606e40742c88dd03e173ccee7933d3a43128faae901a` |
-| `T147-NoLoRa-20261108-610233e12761900d.factory.bin` | `0x0` | 3851056 | `610233e12761900dc2cd25f1f53bc98fee51db5700a0cb4b72be30907bed88da` |
+| `meshtastic-b9b64b10004babe3.bin` | `0x10000` | 3784720 | `b9b64b10004babe3cc5d0a4651f319213cfbf72ba30e8bfa8b346e8c99abaaab` |
+| `T147-NoLoRa-20261113-523a1fa0b5ea92e9.factory.bin` | `0x0` | 3850256 | `523a1fa0b5ea92e92eefae034c5cb181f3a359de1552da915cf079688d175e3f` |
 | `T147-NoLoRa.littlefs.bin` | `0xC90000` | 3538944 | `2025b200ef42e636a5258f8db9f734a855dfb91a8a36c3c2bbdc5ea2f0ce92c6` |
 
 - USB Update writes the application at `0x10000`, preserving NVS and the filesystem.
@@ -78,16 +78,16 @@ Meshtastic `2.8.3.e91f81e`; MeshCore `v1.18.0`; Loader `UIv4.5c-20261010`.
 
 ## Heltec V3 DualBoot
 
-Release: **2026-11-07** · catalog channel: **candidate**.
-Meshtastic `2.8.3.d2a795e`; MeshCore `v1.18.0`; Loader `1.0.0`.
+Release: **2026-11-13** · catalog channel: **candidate**.
+Meshtastic `2.8.3.db76b2c`; MeshCore `v1.18.0`; Loader `1.0.0`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshcore-4db0e014df26f97e.bin` | `0xA0000` | 1668480 | `4db0e014df26f97ecb93340a1627a926253288c5c5a22ecf6043d0723ef6eef8` |
-| `meshtastic-87b29c00182177b7.bin` | `0x300000` | 2279520 | `87b29c00182177b7c3537d90d92f82683aa042c7eb6ec8269801e41c3c06f371` |
+| `meshcore-40a4072a4f293941.bin` | `0xA0000` | 1668480 | `40a4072a4f293941eeff2160bc692ae1d22f1e3717392be8a418b5475e2229ea` |
+| `meshtastic-2474bbec23b0a974.bin` | `0x300000` | 2278784 | `2474bbec23b0a974de6af50277fb91e1e262d1681074aedc317632496fa232d2` |
 | `partitions-dualboot-8mb-v1.bin` | `0x8000` | 4096 | `136629b9345e7d6eec5352c12f20097c15d6f809852ecb629586ae0537517fde` |
 | `loader.bin` | `0x20000` | 290976 | `3ba56a44e1d78c790f3850a4f99f82987fcec5789a68bc4e357b7353790b9bf4` |
-| `APE-Heltec-V3-DualBoot-8MB-20261107-6b17dd024a96d946.factory.bin` | `0x0` | 8388608 | `6b17dd024a96d946442515a1afe7c374344159081cf1e2eb0eda33780bdf3512` |
+| `APE-Heltec-V3-DualBoot-8MB-20261113-3847c4305df699a2.factory.bin` | `0x0` | 8388608 | `3847c4305df699a26890bd9d1151743e7b2dcca1b723828f571b3006a2afe430` |
 
 - USB Update writes MeshCore and Meshtastic. The loader is unchanged.
 - The web guard `ape-heltec-v3-dualboot-8mb-v1` names the existing production 8MB table; it does not introduce a new on-device layout.
