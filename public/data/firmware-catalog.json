@@ -94,9 +94,9 @@
    "requiresExternalRadio": false,
    "wiring": null,
    "loader": {
-    "file": "firmware/heltec-v4/update/loader-2aa4b3da757219c3.bin",
+    "file": "firmware/heltec-v4/update/loader-546bd95c6d8bcf87.bin",
     "offset": "0x20000",
-    "sha256": "2aa4b3da757219c312033fad2d9072c7e1af197d7780bfe2dc8f2eb9a8e62d75",
+    "sha256": "546bd95c6d8bcf87d40ee273b2d19793978060e3b2876ef7b1eefac8f51ec4d1",
     "note": "Not flashed by default. Included in an update only when a release marks loaderChanged."
    },
    "factory": {
@@ -104,9 +104,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261115-45a3ce7abec3cb0f.factory.bin",
+      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261115-c18ae473c3efeca5.factory.bin",
       "offset": "0x0",
-      "sha256": "45a3ce7abec3cb0f88bd321372985213ea2e6277619bda3576bc9e8a2a65d000"
+      "sha256": "c18ae473c3efeca5fe07055694572a30cca2d557b9e62948d3537b9be47ed472"
      }
     ]
    },
@@ -134,10 +134,10 @@
       "offset": "0x3a0000"
      }
     ],
-    "loaderChanged": false
+    "loaderChanged": true
    },
-   "meshcoreVersion": "v1.17.1",
-   "loaderVersion": "UIv4.5c-20261010",
+   "meshcoreVersion": "v1.18.0",
+   "loaderVersion": "UIv4.6-20261115",
    "provenance": {
     "meshcore": {
      "version": "v1.18.0",
@@ -150,7 +150,7 @@
      "source": "https://github.com/meshtastic/firmware"
     },
     "loader": {
-     "version": "UIv4.5c-20261010",
+     "version": "UIv4.6-20261115",
      "commit": null,
      "source": null,
      "sourceState": "local-uncommitted"
@@ -246,17 +246,17 @@
     "antennaWarning": "Connect a suitable antenna before intentionally transmitting with the SX1262."
    },
    "loader": {
-    "file": "firmware/t147-dualboot/update/loader-3b44fb49fe56adf2.bin",
+    "file": "firmware/t147-dualboot/update/loader-61abe67bcdcf3da0.bin",
     "offset": "0x20000",
-    "sha256": "3b44fb49fe56adf2e237ce232eb261dd1a5988d970ff8c9a7e26bd6a04051e61",
+    "sha256": "61abe67bcdcf3da0ff0a2df8af4756c18d11b4b7f0ed5c472384edfc47a06869",
     "note": "Not flashed by default. Included in an update only when a release marks loaderChanged."
    },
    "factory": {
     "eraseAll": true,
     "parts": [
      {
-      "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261115-b2c4267c3c57f35d.factory.bin",
-      "sha256": "b2c4267c3c57f35dc97e932bcce9053e1fbba2adbf2d6764184237495d9bab19",
+      "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261115-03506e557d4e7d9e.factory.bin",
+      "sha256": "03506e557d4e7d9eebae0213e94d9e4e38085574697cd3637608ab5a0c38a727",
       "name": "factory",
       "offset": "0x0"
      }
@@ -286,7 +286,7 @@
       "offset": "0x520000"
      }
     ],
-    "loaderChanged": false
+    "loaderChanged": true
    },
    "provenance": {
     "wadamesh": {
@@ -300,14 +300,14 @@
      "source": "https://github.com/meshtastic/firmware"
     },
     "loader": {
-     "version": "Legacy-20261007",
+     "version": "OneTouch-20261115",
      "commit": null,
      "source": null,
      "sourceState": "local-uncommitted"
     }
    },
    "wadameshVersion": "v1.18.0.1-touch",
-   "loaderVersion": "Legacy-20261007",
+   "loaderVersion": "OneTouch-20261115",
    "ota": {
     "feedUrl": "https://projectsape.github.io/ape-firmware-center/firmware/t147-dualboot/update",
     "board": "waveshare-esp32-s3-touch-lcd-1.47-lora-dualboot",

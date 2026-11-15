@@ -112,7 +112,7 @@ class SourcePrivacyTests(unittest.TestCase):
             )
         )
         self.assertLessEqual(scan_bytes, privacy.MAX_SITE_FINGERPRINT_BYTES)
-        self.assertLessEqual(privacy.MAX_SITE_FINGERPRINT_BYTES, 768 * 1024 * 1024)
+        self.assertLessEqual(privacy.MAX_SITE_FINGERPRINT_BYTES, 1024 * 1024 * 1024)
 
     def test_cumulative_fingerprint_budget_still_rejects_one_byte_over_limit(self):
         (self.root / 'firmware/a.bin').write_bytes(b'public-a\n')

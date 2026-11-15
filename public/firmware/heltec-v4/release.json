@@ -4,21 +4,21 @@
   "layout": "ape-heltec-v4-dualboot-ota-v1",
   "feedUrl": "https://projectsape.github.io/ape-firmware-center/firmware/heltec-v4/update",
   "loader": {
-    "file": "firmware/heltec-v4/update/loader-2aa4b3da757219c3.bin",
-    "bytes": 1012048,
-    "sha256": "2aa4b3da757219c312033fad2d9072c7e1af197d7780bfe2dc8f2eb9a8e62d75",
-    "version": "UIv4.5c-20261010",
+    "file": "firmware/heltec-v4/update/loader-546bd95c6d8bcf87.bin",
+    "bytes": 1161472,
+    "sha256": "546bd95c6d8bcf87d40ee273b2d19793978060e3b2876ef7b1eefac8f51ec4d1",
+    "version": "UIv4.6-20261115",
     "offset": "0x20000",
     "slotSize": "0x180000",
     "bench": false,
     "sourceState": "local-uncommitted",
     "baseline": "ui-v4",
-    "acceptedOn": "2026-10-10"
+    "acceptedOn": "2026-11-15"
   },
   "factory": {
-    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261115-45a3ce7abec3cb0f.factory.bin",
+    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261115-c18ae473c3efeca5.factory.bin",
     "bytes": 16777216,
-    "sha256": "45a3ce7abec3cb0f88bd321372985213ea2e6277619bda3576bc9e8a2a65d000"
+    "sha256": "c18ae473c3efeca5fe07055694572a30cca2d557b9e62948d3537b9be47ed472"
   },
   "partitionTable": {
     "file": "firmware/heltec-v4/update/partitions-ota-v1.bin",

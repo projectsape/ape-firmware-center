@@ -4,21 +4,21 @@
   "layout": "ape-t147-dualboot-ota-v2",
   "feedUrl": "https://projectsape.github.io/ape-firmware-center/firmware/t147-dualboot/update",
   "loader": {
-    "file": "firmware/t147-dualboot/update/loader-3b44fb49fe56adf2.bin",
-    "bytes": 1289104,
-    "sha256": "3b44fb49fe56adf2e237ce232eb261dd1a5988d970ff8c9a7e26bd6a04051e61",
-    "version": "Legacy-20261007",
+    "file": "firmware/t147-dualboot/update/loader-61abe67bcdcf3da0.bin",
+    "bytes": 1288320,
+    "sha256": "61abe67bcdcf3da0ff0a2df8af4756c18d11b4b7f0ed5c472384edfc47a06869",
+    "version": "OneTouch-20261115",
     "offset": "0x20000",
     "slotSize": "0x180000",
     "bench": false,
     "sourceState": "local-uncommitted",
     "baseline": "primary-legacy",
-    "acceptedOn": "2026-10-07"
+    "acceptedOn": "2026-11-15"
   },
   "factory": {
-    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261115-b2c4267c3c57f35d.factory.bin",
+    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261115-03506e557d4e7d9e.factory.bin",
     "bytes": 16777216,
-    "sha256": "b2c4267c3c57f35dc97e932bcce9053e1fbba2adbf2d6764184237495d9bab19"
+    "sha256": "03506e557d4e7d9eebae0213e94d9e4e38085574697cd3637608ab5a0c38a727"
   },
   "partitionTable": {
     "file": "firmware/t147-dualboot/update/partitions-ota-v2.bin",
