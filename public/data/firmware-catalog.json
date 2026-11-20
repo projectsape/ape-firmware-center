@@ -58,7 +58,7 @@
      "size": 4096
     }
    },
-   "meshcoreVersion": "1.17.1",
+   "meshcoreVersion": "v1.18.0",
    "loaderVersion": "1.0.0",
    "provenance": {
     "meshtastic": {

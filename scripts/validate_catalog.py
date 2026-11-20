@@ -111,6 +111,26 @@ def main() -> int:
             meshtastic = provenance.get("meshtastic")
             if isinstance(meshtastic, dict) and meshtastic.get("version") != dev.get("version"):
                 errors.append(f"{dev_id}: Meshtastic provenance version must match device version")
+            # The page prints these next to the component they describe (src/main.js), so a
+            # stale display field publishes a version the device does not ship.
+            shipped = {part.get("name") for plan_key in ("update", "factory")
+                       for part in (dev.get(plan_key) or {}).get("parts", []) if isinstance(part, dict)}
+            if dev.get("loader"):
+                shipped.add("loader")
+            for field, component in (("meshcoreVersion", "meshcore"), ("wadameshVersion", "wadamesh"),
+                                     ("loaderVersion", "loader")):
+                shown = dev.get(field)
+                metadata = provenance.get(component)
+                if shown is None:
+                    if component in shipped:
+                        errors.append(f"{dev_id}: ships {component} but has no {field}")
+                    continue
+                if not isinstance(metadata, dict):
+                    errors.append(f"{dev_id}: {field} is set but provenance has no {component}")
+                elif shown != metadata.get("version"):
+                    errors.append(f"{dev_id}: {field} is {shown!r} but provenance.{component}.version "
+                                  f"is {metadata.get('version')!r}")
+
 
         wiring = dev.get("wiring")
         if dev.get("requiresExternalRadio") is True:
