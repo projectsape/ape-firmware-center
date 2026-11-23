@@ -33,13 +33,13 @@ Upstream projects and licenses:
 
 Upstream base commits of the current builds:
 
-- **Heltec V3** — Meshtastic `647831b251fb2349a8ce85d78490874ccb3bffac`,
+- **Heltec V3** — Meshtastic `d0f4096788545fb3c5e22d2a7e52ac6c268caac1`,
   MeshCore `75b04ef06def54b348400cb1b138afb6749ffd4f`
-- **Heltec V4** — Meshtastic `647831b251fb2349a8ce85d78490874ccb3bffac`,
+- **Heltec V4** — Meshtastic `d0f4096788545fb3c5e22d2a7e52ac6c268caac1`,
   MeshCore `75b04ef06def54b348400cb1b138afb6749ffd4f`
 - **APE T147 LoRa DualBoot** — WadaMesh `3411a8fb3bad000f42ebf0e91f89c158875f57bd`,
-  Meshtastic `647831b251fb2349a8ce85d78490874ccb3bffac` plus the APE T147 changes described above.
-- **T147 NoLoRa** — Meshtastic `647831b251fb2349a8ce85d78490874ccb3bffac`
+  Meshtastic `d0f4096788545fb3c5e22d2a7e52ac6c268caac1` plus the APE T147 changes described above.
+- **T147 NoLoRa** — Meshtastic `d0f4096788545fb3c5e22d2a7e52ac6c268caac1`
   plus the independent APE NoLoRa changes; source availability is unchanged.
 
 #### What the Heltec V3/V4 builds add: dual-boot plumbing, not application changes

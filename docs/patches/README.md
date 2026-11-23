@@ -7,9 +7,9 @@ from: every other file in those builds is upstream, unmodified.
 
 | Patch | Upstream project | Base commit |
 | --- | --- | --- |
-| `heltec-v3-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `647831b251fb2349a8ce85d78490874ccb3bffac` |
+| `heltec-v3-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `d0f4096788545fb3c5e22d2a7e52ac6c268caac1` |
 | `heltec-v3-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `75b04ef06def54b348400cb1b138afb6749ffd4f` |
-| `heltec-v4-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `647831b251fb2349a8ce85d78490874ccb3bffac` |
+| `heltec-v4-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `d0f4096788545fb3c5e22d2a7e52ac6c268caac1` |
 | `heltec-v4-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `75b04ef06def54b348400cb1b138afb6749ffd4f` |
 
 What the patches do — and nothing else:
