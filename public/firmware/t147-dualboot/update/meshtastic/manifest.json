@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "version": "2.8.3.c7fae3a",
-  "app_version": "2.8.3.c7fae3a",
-  "commit": "d0f4096788545fb3c5e22d2a7e52ac6c268caac1",
+  "version": "2.8.3.196e30f",
+  "app_version": "2.8.3.196e30f",
+  "commit": "196e30fe87f15aeed34f5e75e867b4e91e9cd0aa",
   "health_protocol": 0,
   "board": "waveshare-esp32-s3-touch-lcd-1.47-lora-dualboot",
   "component": "meshtastic",
   "layout": "ape-t147-dualboot-ota-v2",
-  "size": 3828128,
-  "sha256": "1eff88d3ace17c85048f40a8bf09edf82c54a93c351838fa5dc8fae4e8f5468b",
-  "firmware_url": "meshtastic-1eff88d3ace17c85.bin",
+  "size": 3838640,
+  "sha256": "f3b038fa5dc903f647a1e3f655a09f8ccbc8d85ab50c25467d093bcef3c954cd",
+  "firmware_url": "meshtastic-f3b038fa5dc903f6.bin",
   "notes": "USB=OTA; same bytes as factory and USB; dualboot layout unchanged.",
-  "signature": "MEYCIQDzTGTFdg+HCMwskBpMcfAEFokSZM2hVF0t4aQkoWLsvwIhALXoAGcgjgGZBgESEamug1xYOYp2tzNsoiIu1virDcn8"
+  "signature": "MEQCIGZ2RlNbYneTt+yJFR+MCwZMFlmNF5g2Jpirr0mM/zzJAiAK2rYl09iiDAQ+7o7xKkc0KjHdv2wUTUJC0GDMw9x0dw=="
 }

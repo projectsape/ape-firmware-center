@@ -16,9 +16,9 @@
     "acceptedOn": "2026-11-15"
   },
   "factory": {
-    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261122-60d28f753e124222.factory.bin",
+    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261126-6798587a3547df59.factory.bin",
     "bytes": 16777216,
-    "sha256": "60d28f753e1242225c43bb2ad9b3663bc34876743046bd33923df27c8d4f1d84"
+    "sha256": "6798587a3547df59f22daa855e31ee824a866c6e7f4601f94cbb796b59f43f88"
   },
   "partitionTable": {
     "file": "firmware/heltec-v4/update/partitions-ota-v1.bin",
@@ -45,16 +45,16 @@
       "slotSize": "0x200000"
     },
     "meshtastic": {
-      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-b3a50cd16ec351c6.bin",
-      "bytes": 2305904,
-      "sha256": "b3a50cd16ec351c6bbc9ca9b2080c31a19ec89986ed5dcd6a2976f8e91f1e800",
+      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-e282bb8c77353cea.bin",
+      "bytes": 2320464,
+      "sha256": "e282bb8c77353ceaa1f85fc8c19f80bfb4dbf6735d0af59c60530efd7db6c830",
       "manifest": "firmware/heltec-v4/update/meshtastic/manifest.json",
-      "version": "2.8.3.465046e",
-      "commit": "d0f4096788545fb3c5e22d2a7e52ac6c268caac1",
-      "espAppVersion": "v2.7.23.b246bcd-1310-g465046e50",
+      "version": "2.8.3.196e30f",
+      "commit": "196e30fe87f15aeed34f5e75e867b4e91e9cd0aa",
+      "espAppVersion": "v2.7.23.b246bcd-1346-g196e30fe8",
       "offset": "0x3a0000",
       "slotSize": "0x300000"
     }
   },
-  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122"
+  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122;apps-20261126"
 }

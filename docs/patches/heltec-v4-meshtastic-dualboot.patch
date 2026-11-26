@@ -50,7 +50,7 @@ index 000000000..45c9f8bb4
 +}
 +#endif
 diff --git a/variants/esp32s3/heltec_v4/platformio.ini b/variants/esp32s3/heltec_v4/platformio.ini
-index 73a863d97..943899843 100644
+index 6f2bb57c9..784b359d2 100644
 --- a/variants/esp32s3/heltec_v4/platformio.ini
 +++ b/variants/esp32s3/heltec_v4/platformio.ini
 @@ -24,8 +24,10 @@ custom_meshtastic_has_mui = true
