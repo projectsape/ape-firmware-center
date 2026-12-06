@@ -33,13 +33,13 @@ External GPS defaults: enabled in both apps, ESP32 RX44/TX43 at 9600 baud. Inclu
 
 ## Waveshare T147 NoLoRa — Meshtastic
 
-Release: **2026-11-26** · catalog channel: **candidate**.
-Meshtastic `2.8.3.196e30f`.
+Release: **2026-12-05** · catalog channel: **candidate**.
+Meshtastic `2.8.4.0ec0660`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshtastic-4fe8615573842d4c.bin` | `0x10000` | 3801344 | `4fe8615573842d4c94186295fa54b4c450eb5abdef6c2f199fbd6805d542cffe` |
-| `T147-NoLoRa-20261126-98f0967b80d6551d.factory.bin` | `0x0` | 3866880 | `98f0967b80d6551da9fabbf84d82ad3e3f0dd4fb3dc9db0ab5e6e7bccae90484` |
+| `meshtastic-c60795217a56170d.bin` | `0x10000` | 3792224 | `c60795217a56170d93e99fe1f2e69e8794a198461d489c0031f4837a0211770c` |
+| `T147-NoLoRa-20261205-143db9148ba0919a.factory.bin` | `0x0` | 3857760 | `143db9148ba0919a00ea356a80f5aca556e7e2a260c3032fd72c724a7255b609` |
 | `T147-NoLoRa.littlefs.bin` | `0xC90000` | 3538944 | `2025b200ef42e636a5258f8db9f734a855dfb91a8a36c3c2bbdc5ea2f0ce92c6` |
 
 - USB Update writes the application at `0x10000`, preserving NVS and the filesystem.

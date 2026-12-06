@@ -345,9 +345,9 @@
    "flashSize": "16MB",
    "psramSize": "8MB",
    "display": "1.47-inch 172\u00d7320 capacitive touch LCD",
-   "version": "2.8.3.196e30f",
+   "version": "2.8.4.0ec0660",
    "channel": "candidate",
-   "releaseDate": "2026-11-26",
+   "releaseDate": "2026-12-05",
    "image": "assets/boards/t147.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -356,9 +356,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/t147-nolora/factory/T147-NoLoRa-20261126-98f0967b80d6551d.factory.bin",
+      "file": "firmware/t147-nolora/factory/T147-NoLoRa-20261205-143db9148ba0919a.factory.bin",
       "offset": "0x0",
-      "sha256": "98f0967b80d6551da9fabbf84d82ad3e3f0dd4fb3dc9db0ab5e6e7bccae90484"
+      "sha256": "143db9148ba0919a00ea356a80f5aca556e7e2a260c3032fd72c724a7255b609"
      },
      {
       "name": "littlefs",
@@ -373,18 +373,18 @@
     "parts": [
      {
       "name": "meshtastic",
-      "file": "firmware/t147-nolora/update/meshtastic-4fe8615573842d4c.bin",
+      "file": "firmware/t147-nolora/update/meshtastic-c60795217a56170d.bin",
       "offset": "0x10000",
-      "sha256": "4fe8615573842d4c94186295fa54b4c450eb5abdef6c2f199fbd6805d542cffe"
+      "sha256": "c60795217a56170d93e99fe1f2e69e8794a198461d489c0031f4837a0211770c"
      }
     ],
     "loaderChanged": false
    },
    "provenance": {
     "meshtastic": {
-     "version": "2.8.3.196e30f",
+     "version": "2.8.4.0ec0660",
      "source": "https://github.com/meshtastic/firmware",
-     "commit": "196e30fe8"
+     "commit": "0ec066055"
     }
    }
   }
