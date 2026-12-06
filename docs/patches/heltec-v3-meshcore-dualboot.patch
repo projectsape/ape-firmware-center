@@ -1,8 +1,8 @@
 diff --git a/examples/companion_radio/main.cpp b/examples/companion_radio/main.cpp
-index 839d4958..dfab0174 100644
+index 57a33c17..c6593eaf 100644
 --- a/examples/companion_radio/main.cpp
 +++ b/examples/companion_radio/main.cpp
-@@ -178,7 +178,11 @@ void setup() {
+@@ -182,7 +182,11 @@ void setup() {
    store.begin();
    the_mesh.begin();
  #elif defined(ESP32)
@@ -33,10 +33,10 @@ index 00000000..416b1dc8
 +#endif
 +
 diff --git a/variants/heltec_v3/platformio.ini b/variants/heltec_v3/platformio.ini
-index 06c02856..e813b8b2 100644
+index bb106487..d62c0d88 100644
 --- a/variants/heltec_v3/platformio.ini
 +++ b/variants/heltec_v3/platformio.ini
-@@ -158,8 +158,10 @@ lib_deps =
+@@ -171,8 +171,10 @@ lib_deps =
  
  [env:Heltec_v3_companion_radio_ble]
  extends = Heltec_lora32_v3
@@ -44,6 +44,6 @@ index 06c02856..e813b8b2 100644
  build_flags =
    ${Heltec_lora32_v3.build_flags}
 +  -D HELTEC_V3_DUALBOOT
-   -I examples/companion_radio/ui-new
+   -I src/helpers/ui/companion-new
    -D MAX_CONTACTS=350
    -D MAX_GROUP_CHANNELS=40

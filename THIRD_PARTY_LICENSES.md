@@ -33,10 +33,10 @@ Upstream projects and licenses:
 
 Upstream base commits of the current builds:
 
-- **Heltec V3** — Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa`,
-  MeshCore `75b04ef06def54b348400cb1b138afb6749ffd4f`
-- **Heltec V4** — Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa`,
-  MeshCore `75b04ef06def54b348400cb1b138afb6749ffd4f`
+- **Heltec V3** — Meshtastic `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda`,
+  MeshCore `a2921870ce519bc05db29e1a8aa6d717ba19624c`
+- **Heltec V4** — Meshtastic `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda`,
+  MeshCore `a2921870ce519bc05db29e1a8aa6d717ba19624c`
 - **APE T147 LoRa DualBoot** — WadaMesh `cafbe1e89b0aa7c6889f93a1e2a83dcad12526f1`,
   Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa` plus the APE T147 changes described above.
 - **T147 NoLoRa** — Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa`

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-05",
  "devices": [
   {
    "id": "heltec-v3",
@@ -9,9 +9,9 @@
    "firmware": "APE DualBoot",
    "chipFamily": "ESP32-S3",
    "flashSize": "8MB",
-   "version": "2.8.3.196e30f",
+   "version": "2.8.4.0ec0660",
    "channel": "candidate",
-   "releaseDate": "2026-11-26",
+   "releaseDate": "2026-12-05",
    "image": "assets/boards/heltec-v3.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -26,9 +26,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/heltec-v3/factory/APE-Heltec-V3-DualBoot-8MB-20261126-38479b6c116028f2.factory.bin",
+      "file": "firmware/heltec-v3/factory/APE-Heltec-V3-DualBoot-8MB-20261205-badf6bc2723656b7.factory.bin",
       "offset": "0x0",
-      "sha256": "38479b6c116028f232490a6ae2d466fa2bbba76f661f1e9e55babb8b73e20b79"
+      "sha256": "badf6bc2723656b7c8d3bbad166ef1d82913e5b875d259ad06fe69f15d62544e"
      }
     ]
    },
@@ -37,15 +37,15 @@
     "parts": [
      {
       "name": "meshcore",
-      "file": "firmware/heltec-v3/update/meshcore-600c8ad00df3f3c6.bin",
+      "file": "firmware/heltec-v3/update/meshcore-bf360896455b39d1.bin",
       "offset": "0xA0000",
-      "sha256": "600c8ad00df3f3c6db6df088a3c82b37d44a52476b1dd4bf166472e938632946"
+      "sha256": "bf360896455b39d1b0455446164c5688a4934a1810fea4088a5f9410915a718c"
      },
      {
       "name": "meshtastic",
-      "file": "firmware/heltec-v3/update/meshtastic-9773f003cb1f5d3d.bin",
+      "file": "firmware/heltec-v3/update/meshtastic-8680d7944d9cbd69.bin",
       "offset": "0x300000",
-      "sha256": "9773f003cb1f5d3d58b75cb1adce6237c53b1a3ab956d57f7c3a01f2968a9d35"
+      "sha256": "8680d7944d9cbd696dbade43ade82574735b515391abf18dcad7bcb3ba437ee6"
      }
     ],
     "loaderChanged": false,
@@ -58,18 +58,18 @@
      "size": 4096
     }
    },
-   "meshcoreVersion": "v1.18.0",
+   "meshcoreVersion": "v1.19.0",
    "loaderVersion": "1.0.0",
    "provenance": {
     "meshtastic": {
-     "version": "2.8.3.196e30f",
+     "version": "2.8.4.0ec0660",
      "source": "https://github.com/meshtastic/firmware",
-     "commit": "196e30fe8"
+     "commit": "0ec066055"
     },
     "meshcore": {
-     "version": "v1.18.0",
+     "version": "v1.19.0",
      "source": "https://github.com/meshcore-dev/MeshCore",
-     "commit": "13ef84dc54f5da38f6321adc254841574df15c7a"
+     "commit": "a2921870ce519bc05db29e1a8aa6d717ba19624c"
     },
     "loader": {
      "version": "1.0.0",
@@ -87,9 +87,9 @@
    "chipFamily": "ESP32-S3",
    "flashSize": "16MB",
    "psramSize": "2MB QUAD/QSPI",
-   "version": "2.8.3.196e30f",
+   "version": "2.8.4.0ec0660",
    "channel": "candidate",
-   "releaseDate": "2026-11-26",
+   "releaseDate": "2026-12-05",
    "image": "assets/boards/heltec-v4.webp",
    "requiresExternalRadio": false,
    "wiring": null,
@@ -104,9 +104,9 @@
     "parts": [
      {
       "name": "factory",
-      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261126-6798587a3547df59.factory.bin",
+      "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261205-97d7c1be50caae11.factory.bin",
       "offset": "0x0",
-      "sha256": "6798587a3547df59f22daa855e31ee824a866c6e7f4601f94cbb796b59f43f88"
+      "sha256": "97d7c1be50caae11f0a6acc4f6892d9a214e2e764bafdd08dbcb429da60372ca"
      }
     ]
    },
@@ -123,30 +123,30 @@
     "parts": [
      {
       "name": "meshcore",
-      "file": "firmware/heltec-v4/update/meshcore/meshcore-29b657e7a3b3e653.bin",
-      "sha256": "29b657e7a3b3e653cc5c477c7da73dc1b18de5ca0cabfdb8e1838907f8a00de6",
+      "file": "firmware/heltec-v4/update/meshcore/meshcore-9a0f955e6e21a98e.bin",
+      "sha256": "9a0f955e6e21a98ea761435581a07e697c502f3cfc4d5ca7d7b6f7cc4b20dab9",
       "offset": "0x1a0000"
      },
      {
       "name": "meshtastic",
-      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-e282bb8c77353cea.bin",
-      "sha256": "e282bb8c77353ceaa1f85fc8c19f80bfb4dbf6735d0af59c60530efd7db6c830",
+      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-5cc6474e6e8186ee.bin",
+      "sha256": "5cc6474e6e8186eec4b275dcc9cd972cce5da712f13f3ffc9f218e27ad1ff9bb",
       "offset": "0x3a0000"
      }
     ],
     "loaderChanged": false
    },
-   "meshcoreVersion": "v1.18.0",
+   "meshcoreVersion": "v1.19.0",
    "loaderVersion": "UIv4.6-20261115",
    "provenance": {
     "meshcore": {
-     "version": "v1.18.0",
-     "commit": "75b04ef06def54b348400cb1b138afb6749ffd4f",
+     "version": "v1.19.0",
+     "commit": "a2921870ce519bc05db29e1a8aa6d717ba19624c",
      "source": "https://github.com/meshcore-dev/MeshCore"
     },
     "meshtastic": {
-     "version": "2.8.3.196e30f",
-     "commit": "196e30fe87f15aeed34f5e75e867b4e91e9cd0aa",
+     "version": "2.8.4.0ec0660",
+     "commit": "0ec0660559f9d74762f78e1c9e9b9a8b5436cfda",
      "source": "https://github.com/meshtastic/firmware"
     },
     "loader": {

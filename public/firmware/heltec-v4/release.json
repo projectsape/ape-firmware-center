@@ -16,9 +16,9 @@
     "acceptedOn": "2026-11-15"
   },
   "factory": {
-    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261126-6798587a3547df59.factory.bin",
+    "file": "firmware/heltec-v4/factory/APE-Heltec-V4-DualBoot-OTA-20261205-97d7c1be50caae11.factory.bin",
     "bytes": 16777216,
-    "sha256": "6798587a3547df59f22daa855e31ee824a866c6e7f4601f94cbb796b59f43f88"
+    "sha256": "97d7c1be50caae11f0a6acc4f6892d9a214e2e764bafdd08dbcb429da60372ca"
   },
   "partitionTable": {
     "file": "firmware/heltec-v4/update/partitions-ota-v1.bin",
@@ -34,27 +34,27 @@
   },
   "components": {
     "meshcore": {
-      "file": "firmware/heltec-v4/update/meshcore/meshcore-29b657e7a3b3e653.bin",
-      "bytes": 1666736,
-      "sha256": "29b657e7a3b3e653cc5c477c7da73dc1b18de5ca0cabfdb8e1838907f8a00de6",
+      "file": "firmware/heltec-v4/update/meshcore/meshcore-9a0f955e6e21a98e.bin",
+      "bytes": 1707200,
+      "sha256": "9a0f955e6e21a98ea761435581a07e697c502f3cfc4d5ca7d7b6f7cc4b20dab9",
       "manifest": "firmware/heltec-v4/update/meshcore/manifest.json",
-      "version": "v1.18.0",
-      "commit": "75b04ef06def54b348400cb1b138afb6749ffd4f",
+      "version": "v1.19.0",
+      "commit": "a2921870ce519bc05db29e1a8aa6d717ba19624c",
       "espAppVersion": "esp-idf: v4.4.7 38eeba213a",
       "offset": "0x1a0000",
       "slotSize": "0x200000"
     },
     "meshtastic": {
-      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-e282bb8c77353cea.bin",
-      "bytes": 2320464,
-      "sha256": "e282bb8c77353ceaa1f85fc8c19f80bfb4dbf6735d0af59c60530efd7db6c830",
+      "file": "firmware/heltec-v4/update/meshtastic/meshtastic-5cc6474e6e8186ee.bin",
+      "bytes": 2327488,
+      "sha256": "5cc6474e6e8186eec4b275dcc9cd972cce5da712f13f3ffc9f218e27ad1ff9bb",
       "manifest": "firmware/heltec-v4/update/meshtastic/manifest.json",
-      "version": "2.8.3.196e30f",
-      "commit": "196e30fe87f15aeed34f5e75e867b4e91e9cd0aa",
-      "espAppVersion": "v2.7.23.b246bcd-1346-g196e30fe8",
+      "version": "2.8.4.0ec0660",
+      "commit": "0ec0660559f9d74762f78e1c9e9b9a8b5436cfda",
+      "espAppVersion": "v2.7.23.b246bcd-1397-g0ec066055",
       "offset": "0x3a0000",
       "slotSize": "0x300000"
     }
   },
-  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122;apps-20261126"
+  "approval": "owner-authorized-heltec-v4-dualboot-ota-publication-20261010;owner-authorized-v4-loader-usb-identity-20261010;owner-authorized-v4-usb-layout-guard-20261010;owner-authorized-v4-ui45c-t147-parity-and-publication-20261010;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122;apps-20261126;apps-20261205"
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "version": "v1.18.0",
-  "app_version": "v1.18.0",
-  "commit": "75b04ef06def54b348400cb1b138afb6749ffd4f",
+  "version": "v1.19.0",
+  "app_version": "v1.19.0",
+  "commit": "a2921870ce519bc05db29e1a8aa6d717ba19624c",
   "health_protocol": 0,
   "board": "heltec-v4-dualboot",
   "component": "meshcore",
   "layout": "ape-heltec-v4-dualboot-ota-v1",
-  "size": 1666736,
-  "sha256": "29b657e7a3b3e653cc5c477c7da73dc1b18de5ca0cabfdb8e1838907f8a00de6",
-  "firmware_url": "meshcore-29b657e7a3b3e653.bin",
+  "size": 1707200,
+  "sha256": "9a0f955e6e21a98ea761435581a07e697c502f3cfc4d5ca7d7b6f7cc4b20dab9",
+  "firmware_url": "meshcore-9a0f955e6e21a98e.bin",
   "notes": "USB=OTA; same bytes as factory and USB; dualboot layout unchanged.",
-  "signature": "MEYCIQD52D92nAwJX1A8hWMYRSdkerCFsfLymt2AL/KV3l+fiAIhAP6nWyi4crWgDCckzzICjhQYv75PjJNVf5bFZYBYZVmP"
+  "signature": "MEQCIG+tW1nXl6W6Zij2sKXXrX6zjVzjzkCqFSOXFa6MHwJuAiAEaeVLawd/yB+Rw+syp2yyP0V/WigY3ccfGBaI8KarPA=="
 }

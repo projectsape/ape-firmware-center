@@ -7,10 +7,10 @@ from: every other file in those builds is upstream, unmodified.
 
 | Patch | Upstream project | Base commit |
 | --- | --- | --- |
-| `heltec-v3-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa` |
-| `heltec-v3-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `75b04ef06def54b348400cb1b138afb6749ffd4f` |
-| `heltec-v4-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa` |
-| `heltec-v4-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `75b04ef06def54b348400cb1b138afb6749ffd4f` |
+| `heltec-v3-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda` |
+| `heltec-v3-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `a2921870ce519bc05db29e1a8aa6d717ba19624c` |
+| `heltec-v4-meshtastic-dualboot.patch` | [meshtastic/firmware](https://github.com/meshtastic/firmware) | `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda` |
+| `heltec-v4-meshcore-dualboot.patch` | [meshcore-dev/MeshCore](https://github.com/meshcore-dev/MeshCore) | `a2921870ce519bc05db29e1a8aa6d717ba19624c` |
 
 What the patches do — and nothing else:
 

@@ -47,16 +47,16 @@ Meshtastic `2.8.3.196e30f`.
 
 ## Heltec V4 DualBoot with OTA
 
-Release: **2026-11-26** · catalog channel: **candidate**.
-Meshtastic `2.8.3.196e30f`; MeshCore `v1.18.0`; Loader `UIv4.6-20261115`.
+Release: **2026-12-05** · catalog channel: **candidate**.
+Meshtastic `2.8.4.0ec0660`; MeshCore `v1.18.0`; Loader `UIv4.6-20261115`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshcore-29b657e7a3b3e653.bin` | `0x1a0000` | 1666736 | `29b657e7a3b3e653cc5c477c7da73dc1b18de5ca0cabfdb8e1838907f8a00de6` |
-| `meshtastic-e282bb8c77353cea.bin` | `0x3a0000` | 2320464 | `e282bb8c77353ceaa1f85fc8c19f80bfb4dbf6735d0af59c60530efd7db6c830` |
+| `meshcore-9a0f955e6e21a98e.bin` | `0x1a0000` | 1707200 | `9a0f955e6e21a98ea761435581a07e697c502f3cfc4d5ca7d7b6f7cc4b20dab9` |
+| `meshtastic-5cc6474e6e8186ee.bin` | `0x3a0000` | 2327488 | `5cc6474e6e8186eec4b275dcc9cd972cce5da712f13f3ffc9f218e27ad1ff9bb` |
 | `partitions-ota-v1.bin` | `0x8000` | 4096 | `23353614a32bd5d4213e986be966c09076ba94232b740097d2f9089f89779ba1` |
 | `loader-546bd95c6d8bcf87.bin` | `0x20000` | 1161472 | `546bd95c6d8bcf87d40ee273b2d19793978060e3b2876ef7b1eefac8f51ec4d1` |
-| `APE-Heltec-V4-DualBoot-OTA-20261126-6798587a3547df59.factory.bin` | `0x0` | 16777216 | `6798587a3547df59f22daa855e31ee824a866c6e7f4601f94cbb796b59f43f88` |
+| `APE-Heltec-V4-DualBoot-OTA-20261205-97d7c1be50caae11.factory.bin` | `0x0` | 16777216 | `97d7c1be50caae11f0a6acc4f6892d9a214e2e764bafdd08dbcb429da60372ca` |
 
 - USB Update writes MeshCore and Meshtastic. The loader is unchanged.
 - Layout `ape-heltec-v4-dualboot-ota-v1`; the installed partition sector is checked before each USB update.
@@ -78,16 +78,16 @@ Meshtastic `2.8.3.196e30f`; MeshCore `v1.18.0`; Loader `UIv4.6-20261115`.
 
 ## Heltec V3 DualBoot
 
-Release: **2026-11-26** · catalog channel: **candidate**.
-Meshtastic `2.8.3.196e30f`; MeshCore `v1.18.0`; Loader `1.0.0`.
+Release: **2026-12-05** · catalog channel: **candidate**.
+Meshtastic `2.8.4.0ec0660`; MeshCore `v1.18.0`; Loader `1.0.0`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `meshcore-600c8ad00df3f3c6.bin` | `0xA0000` | 1668480 | `600c8ad00df3f3c6db6df088a3c82b37d44a52476b1dd4bf166472e938632946` |
-| `meshtastic-9773f003cb1f5d3d.bin` | `0x300000` | 2298800 | `9773f003cb1f5d3d58b75cb1adce6237c53b1a3ab956d57f7c3a01f2968a9d35` |
+| `meshcore-bf360896455b39d1.bin` | `0xA0000` | 1681936 | `bf360896455b39d1b0455446164c5688a4934a1810fea4088a5f9410915a718c` |
+| `meshtastic-8680d7944d9cbd69.bin` | `0x300000` | 2306624 | `8680d7944d9cbd696dbade43ade82574735b515391abf18dcad7bcb3ba437ee6` |
 | `partitions-dualboot-8mb-v1.bin` | `0x8000` | 4096 | `136629b9345e7d6eec5352c12f20097c15d6f809852ecb629586ae0537517fde` |
 | `loader.bin` | `0x20000` | 290976 | `3ba56a44e1d78c790f3850a4f99f82987fcec5789a68bc4e357b7353790b9bf4` |
-| `APE-Heltec-V3-DualBoot-8MB-20261126-38479b6c116028f2.factory.bin` | `0x0` | 8388608 | `38479b6c116028f232490a6ae2d466fa2bbba76f661f1e9e55babb8b73e20b79` |
+| `APE-Heltec-V3-DualBoot-8MB-20261205-badf6bc2723656b7.factory.bin` | `0x0` | 8388608 | `badf6bc2723656b7c8d3bbad166ef1d82913e5b875d259ad06fe69f15d62544e` |
 
 - USB Update writes MeshCore and Meshtastic. The loader is unchanged.
 - The web guard `ape-heltec-v3-dualboot-8mb-v1` names the existing production 8MB table; it does not introduce a new on-device layout.
