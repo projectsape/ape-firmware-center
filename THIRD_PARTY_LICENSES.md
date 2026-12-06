@@ -37,8 +37,8 @@ Upstream base commits of the current builds:
   MeshCore `a2921870ce519bc05db29e1a8aa6d717ba19624c`
 - **Heltec V4** — Meshtastic `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda`,
   MeshCore `a2921870ce519bc05db29e1a8aa6d717ba19624c`
-- **APE T147 LoRa DualBoot** — WadaMesh `cafbe1e89b0aa7c6889f93a1e2a83dcad12526f1`,
-  Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa` plus the APE T147 changes described above.
+- **APE T147 LoRa DualBoot** — WadaMesh `90dc85966f146aa2fa8d2ca7f9ff02a3405aa6e8`,
+  Meshtastic `0ec0660559f9d74762f78e1c9e9b9a8b5436cfda` plus the APE T147 changes described above.
 - **T147 NoLoRa** — Meshtastic `196e30fe87f15aeed34f5e75e867b4e91e9cd0aa`
   plus the independent APE NoLoRa changes; source availability is unchanged.
 

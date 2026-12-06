@@ -11,16 +11,16 @@ is still awaiting that pass.
 
 ## Waveshare T147 LoRa DualBoot — WadaMesh + Meshtastic + OTA
 
-Release: **2026-11-26** · catalog channel: **candidate**.
-WadaMesh `v1.18.0.1-touch`; Meshtastic `2.8.3.196e30f`; Loader `OneTouch-20261115`.
+Release: **2026-12-05** · catalog channel: **candidate**.
+WadaMesh `v1.18.0.1-touch`; Meshtastic `2.8.4.0ec0660`; Loader `OneTouch-20261115`.
 
 | Artifact | Slot | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| `wadamesh-5694059e5a34182c.bin` | `0x1a0000` | 3662432 | `5694059e5a34182cbbd3a205e5ba42ed90f06dd8b65510b79f47f7ff8315e2b4` |
-| `meshtastic-f3b038fa5dc903f6.bin` | `0x520000` | 3838640 | `f3b038fa5dc903f647a1e3f655a09f8ccbc8d85ab50c25467d093bcef3c954cd` |
+| `wadamesh-2c402facfa1afc41.bin` | `0x1a0000` | 3667632 | `2c402facfa1afc41e8ac23e97b1af28f501a829cf320d5d445cffe20051b6ec6` |
+| `meshtastic-d59231c1916e4053.bin` | `0x520000` | 3826128 | `d59231c1916e405346a7ff4cd22ca24dc8ea45566ea7c67e348430f7bdf02e2a` |
 | `partitions-ota-v2.bin` | `0x8000` | 4096 | `c7e60fcb1a19ecb84df674a908c8e48744e3f5fb8a81fa19fb4f341b07db4cfa` |
 | `loader-61abe67bcdcf3da0.bin` | `0x20000` | 1288320 | `61abe67bcdcf3da0ff0a2df8af4756c18d11b4b7f0ed5c472384edfc47a06869` |
-| `APE-T147-LoRa-DualBoot-OTA-20261126-a7dcf2003954eb0c.factory.bin` | `0x0` | 16777216 | `a7dcf2003954eb0c18e45e1699150c1be60e8f95845e04641b3aecb6b996ff24` |
+| `APE-T147-LoRa-DualBoot-OTA-20261205-79ff1ab92229fae8.factory.bin` | `0x0` | 16777216 | `79ff1ab92229fae8e4a6233856ed62512857fb74918163ddfd4a1a3d3f6621b6` |
 
 - USB Update writes WadaMesh and Meshtastic. The loader is unchanged.
 - Layout `ape-t147-dualboot-ota-v2`; the installed partition sector is checked before each USB update.

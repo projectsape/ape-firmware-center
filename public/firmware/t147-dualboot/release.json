@@ -16,9 +16,9 @@
     "acceptedOn": "2026-11-15"
   },
   "factory": {
-    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261126-a7dcf2003954eb0c.factory.bin",
+    "file": "firmware/t147-dualboot/factory/APE-T147-LoRa-DualBoot-OTA-20261205-79ff1ab92229fae8.factory.bin",
     "bytes": 16777216,
-    "sha256": "a7dcf2003954eb0c18e45e1699150c1be60e8f95845e04641b3aecb6b996ff24"
+    "sha256": "79ff1ab92229fae8e4a6233856ed62512857fb74918163ddfd4a1a3d3f6621b6"
   },
   "partitionTable": {
     "file": "firmware/t147-dualboot/update/partitions-ota-v2.bin",
@@ -34,29 +34,29 @@
   },
   "components": {
     "wadamesh": {
-      "file": "firmware/t147-dualboot/update/wadamesh/wadamesh-5694059e5a34182c.bin",
-      "bytes": 3662432,
-      "sha256": "5694059e5a34182cbbd3a205e5ba42ed90f06dd8b65510b79f47f7ff8315e2b4",
+      "file": "firmware/t147-dualboot/update/wadamesh/wadamesh-2c402facfa1afc41.bin",
+      "bytes": 3667632,
+      "sha256": "2c402facfa1afc41e8ac23e97b1af28f501a829cf320d5d445cffe20051b6ec6",
       "manifest": "firmware/t147-dualboot/update/wadamesh/manifest.json",
       "version": "v1.18.0.1-touch",
-      "commit": "cafbe1e89b0aa7c6889f93a1e2a83dcad12526f1",
+      "commit": "90dc85966f146aa2fa8d2ca7f9ff02a3405aa6e8",
       "espAppVersion": "esp-idf: v4.4.7 38eeba213a",
       "offset": "0x1a0000",
       "slotSize": "0x380000"
     },
     "meshtastic": {
-      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-f3b038fa5dc903f6.bin",
-      "bytes": 3838640,
-      "sha256": "f3b038fa5dc903f647a1e3f655a09f8ccbc8d85ab50c25467d093bcef3c954cd",
+      "file": "firmware/t147-dualboot/update/meshtastic/meshtastic-d59231c1916e4053.bin",
+      "bytes": 3826128,
+      "sha256": "d59231c1916e405346a7ff4cd22ca24dc8ea45566ea7c67e348430f7bdf02e2a",
       "manifest": "firmware/t147-dualboot/update/meshtastic/manifest.json",
-      "version": "2.8.3.196e30f",
-      "commit": "196e30fe87f15aeed34f5e75e867b4e91e9cd0aa",
-      "espAppVersion": "v2.8.0.47db0e3-432-g196e30fe8-d",
+      "version": "2.8.4.0ec0660",
+      "commit": "0ec0660559f9d74762f78e1c9e9b9a8b5436cfda",
+      "espAppVersion": "v2.8.0.47db0e3-483-g0ec066055-d",
       "offset": "0x520000",
       "slotSize": "0x400000"
     }
   },
-  "approval": "owner-authorized-wadamesh-v1.17.4-touch-publication-20261004;owner-authorized-loader-usb-identity-20261004;owner-authorized-stamped-adoption-test-20261004;owner-accepted-and-authorized-loader-auto-check-publication-20261007;owner-authorized-wadamesh-beta90-publication-20261009;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;owner-authorized-20261029-gps-beta101-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122;apps-20261126",
+  "approval": "owner-authorized-wadamesh-v1.17.4-touch-publication-20261004;owner-authorized-loader-usb-identity-20261004;owner-authorized-stamped-adoption-test-20261004;owner-accepted-and-authorized-loader-auto-check-publication-20261007;owner-authorized-wadamesh-beta90-publication-20261009;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261017-app-round;owner-authorized-20261024-app-round;owner-authorized-20261028-app-round;owner-authorized-20261029-gps-beta101-round;apps-20261102;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;owner-authorized-20261011-v4-and-t147-dualboot-ota-round-publication;apps-20261115;apps-20261119;apps-20261122;apps-20261126;apps-20261205",
   "partitions": {
     "nvs": {
       "type": 1,
